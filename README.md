@@ -1,0 +1,1 @@
+Simulation of Lovelock's model [Daisyworld](https://en.wikipedia.org/wiki/Daisyworld) 
